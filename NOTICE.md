@@ -1,7 +1,11 @@
 # Text provenance
 
-The Serio texts use modified language from the sources below. Keep this notice and the accompanying source notices with copies of the license documents. These notices concern the wording of the license documents. They do not offer a second license for the software or work to which a Serio text is applied.
+The Serio texts adapt modified language from the sources below. This repository is not a GitHub fork of any upstream repository and does not imply endorsement by any upstream author or organization. Keep this notice and the accompanying source notices with copies of the license documents. These notices concern the wording of the license documents only; they do not offer a second license for the software or work to which a Serio text is applied.
 
-- [MIT + NO CLAUDE License 1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE), Copyright (c) 2026 The Shop. The Serio texts adapt the exclusion, reservation, downstream and cure provisions. [Original permission, exclusion and disclaimer](notices/MITNC-1.0.txt).
+- [MIT + NO CLAUDE License 1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)), Copyright (c) 2026 The Shop. The Serio texts adapt the exclusion, reservation, downstream and cure provisions. [Original permission, exclusion and disclaimer](notices/MITNC-1.0.txt).
 - [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Serio texts adapt grant, patent, notice and contribution language and add different eligibility, purpose, source and termination rules. [Original text](notices/Apache-2.0.txt). The Serio texts differ from the original.
 - [Cassini-Huygens noncommercial use terms 1.0](https://github.com/Burntgogi/Cassini-Huygens/blob/54147e814fb8bce1881c505cc883e0abfe422afd/LICENSE.md), 2026 Burntgogi. The Education draft and NonCommercial 1.0 generalize its classroom, exhibition, attribution and commercial-use rules.
+
+## Acknowledgments
+
+Thank you to **The Shop** ([the-shop/mitnc](https://github.com/the-shop/mitnc)) for publishing `MITNC-1.0`, from which the exclusion, reservation-of-rights, downstream protection, and cure clauses were adapted, and to the authors of Apache License 2.0 and Cassini-Huygens noncommercial use terms 1.0 for their published source texts.
