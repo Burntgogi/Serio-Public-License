@@ -1,6 +1,6 @@
 # Serio Public License
 
-[![License: SPL-NC-1.0](https://img.shields.io/badge/License-SPL--NC--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [한국어](README.md)
+[![License: SE-PL-1.0](https://img.shields.io/badge/License-SE--PL--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [한국어](README.md)
 
 A simple license for projects that welcome noncommercial sharing while asking business users to get written permission first.
 

@@ -1,6 +1,6 @@
 # Serio Public License
 
-[![License: SPL-NC-1.0](https://img.shields.io/badge/License-SPL--NC--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [English](README.en.md)
+[![License: SE-PL-1.0](https://img.shields.io/badge/License-SE--PL--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [English](README.en.md)
 
 비상업 공유는 편하게 열고, 상업 이용은 권리자와 미리 서면으로 협의할 때 쓰는 라이선스입니다.
 

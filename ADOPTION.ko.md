@@ -41,7 +41,7 @@
 ### README 배지 스니펫
 
 ```markdown
-[![License: SPL-NC-1.0](https://img.shields.io/badge/License-SPL--NC--1.0-red.svg)](licenses/NonCommercial-1.0.md)
+[![License: SE-PL-1.0](https://img.shields.io/badge/License-SE--PL--1.0-red.svg)](licenses/NonCommercial-1.0.md)
 ```
 
 *저장소 일부 경로에만 적용한다면 배지가 해당 적용 대상 라이선스를 가리킨다는 점을 함께 적어 주세요.*
