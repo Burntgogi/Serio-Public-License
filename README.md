@@ -1,21 +1,15 @@
 # Serio Public License
 
-[![License: SE-PL-1.0](https://img.shields.io/badge/License-SE--PL--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [English](README.en.md)
+[![License: SE-PL-1.1](https://img.shields.io/badge/License-SE--PL--1.1-red.svg)](licenses/NonCommercial-1.1.md) [![License: SE-PL-P-1.1](https://img.shields.io/badge/License-SE--PL--P--1.1-blue.svg)](licenses/Permissive-1.1.md) · [English](README.en.md)
 
-비상업 공유는 편하게 열고, 상업 이용은 권리자와 미리 서면으로 협의할 때 쓰는 라이선스입니다.
+상업적 이용을 허용할지, 사전에 허가를 받을지에 따라 선택해 주세요.
 
-## 한눈에 보기
+- **[Permissive 1.1](licenses/Permissive-1.1.md)**은 기업 내부 사용과 유료 제품 배포를 허용합니다. 원문과 고지를 보존하고 변경한 파일을 표시해 주세요.
+- **[NonCommercial 1.1](licenses/NonCommercial-1.1.md)**은 비상업적 연구·교육·수정·공유를 허용합니다. 기업의 도입 시험이나 유료 서비스에는 관련 권리자의 사전 서면 허가가 필요합니다.
 
-- **비상업 이용:** 개인 작업, 연구, 교육, 무료 커뮤니티, 수정·재배포가 가능합니다. 출처·변경 표시만 남겨 주시면 되며 **소스 공개 의무는 없습니다.**
-- **상업 이용:** 무료라도 기업 업무, 고객 납품, 유료 서비스, 광고·홍보 대가 후원, 상업 모델 학습에는 **모든 관련 권리자의 사전 서면 허가**가 필요합니다.
-- **Anthropic 배제:** Anthropic과 관계사에는 권리를 주지 않습니다. 일반 공개 호스팅이나 독립 이용자의 비상업 도구 선택은 구별하며, Anthropic에 별도 권리도 생기지 않습니다.
+두 유형 모두 소스 공개 의무는 없습니다. Anthropic과 그 대리인에게는 이용권을 부여하지 않습니다. 독립 이용자의 도구 선택에 관한 조건은 각 전문 제6.4조를 확인해 주세요.
 
-## 안내 문서
-
-- [NonCommercial 1.0 영문 전문](licenses/NonCommercial-1.0.md) — 기준 문안
-- [적용 방법](ADOPTION.ko.md) — 패키지 예시, 배지 스니펫
-- [이용 사례](CASES.ko.md) · [서면 허가 요청](PERMISSION.ko.md)
-- [문안 이용 조건](COPYING.md) · [출처와 고지](NOTICE.md)
+[적용 방법](ADOPTION.ko.md) · [이용 사례](CASES.ko.md) · [허가 요청](PERMISSION.ko.md) · [1.1 변경점](CHANGES.ko.md) · [문안 이용 조건](COPYING.md)
 
 ## 감사
 

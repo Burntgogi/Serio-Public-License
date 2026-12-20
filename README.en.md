@@ -1,20 +1,15 @@
 # Serio Public License
 
-[![License: SE-PL-1.0](https://img.shields.io/badge/License-SE--PL--1.0-red.svg)](licenses/NonCommercial-1.0.md) · [한국어](README.md)
+[![License: SE-PL-1.1](https://img.shields.io/badge/License-SE--PL--1.1-red.svg)](licenses/NonCommercial-1.1.md) [![License: SE-PL-P-1.1](https://img.shields.io/badge/License-SE--PL--P--1.1-blue.svg)](licenses/Permissive-1.1.md) · [한국어](README.md)
 
-A simple license for projects that welcome noncommercial sharing while asking business users to get written permission first.
+Choose the terms you want for commercial use.
 
-## At a glance
+- **[Permissive 1.1](licenses/Permissive-1.1.md)** allows commercial use and distribution. Keep the text and notices and identify modified files.
+- **[NonCommercial 1.1](licenses/NonCommercial-1.1.md)** allows noncommercial research, teaching, modification and sharing. Business pilots and paid services require separate prior written permission from the relevant rights holders.
 
-- **Noncommercial use:** Use, modify, host, and share for personal work, research, teaching, or free community sites. Keep credits and change notes; **no source disclosure is required.**
-- **Business use:** Even if offered for free, business work, client delivery, paid services, ads or promotional sponsorship, and commercial model training require **prior written permission from all relevant holders.**
-- **Anthropic & tools:** No rights go to Anthropic or its affiliates. Ordinary public hosting and independent noncommercial tool choices are distinguished, without granting Anthropic independent rights.
+Neither edition requires source disclosure. Both exclude Anthropic and parties acting on its behalf. Section 6.4 explains the limits for independent tool use. Prior grants remain valid.
 
-## Guides & texts
-
-- [NonCommercial 1.0 (English text)](licenses/NonCommercial-1.0.md)
-- [Copying terms](COPYING.md) · [Provenance & notices](NOTICE.md)
-- Korean guides: [Adoption, packages & badge](ADOPTION.ko.md) · [Use cases](CASES.ko.md) · [Permission](PERMISSION.ko.md)
+[Adoption guide (Korean)](ADOPTION.ko.md) · [Examples (Korean)](CASES.ko.md) · [Permission requests (Korean)](PERMISSION.ko.md) · [Copying the texts](COPYING.md)
 
 ## Thanks
 

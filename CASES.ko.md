@@ -1,6 +1,6 @@
-# NonCommercial 1.0 이용 사례
+# NonCommercial 1.1 이용 사례
 
-이 표는 [영문 전문](licenses/NonCommercial-1.0.md)이 적용된 자료를 전제로 한다. 별도 허가와 법정 예외는 제7조를 확인한다.
+이 표는 [영문 전문](licenses/NonCommercial-1.1.md)이 적용된 자료를 전제로 한다. 별도 허가와 법정 예외는 제7조를 확인한다.
 
 | 상황 | 판단 | 근거 |
 |---|---|---|
