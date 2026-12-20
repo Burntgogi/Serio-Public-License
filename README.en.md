@@ -1,19 +1,17 @@
-# Serio Public License 1.0
+# Serio Public License
 
-**Draft for review** · [한국어](README.md)
+**[NonCommercial 1.0 · final English text](licenses/NonCommercial-1.0.md)** · [한국어](README.md)
 
-Choose one complete text for material you control. Identify the copyright holders, covered paths, effective release and exceptions in a separate scope notice.
+Choose NonCommercial only for projects where commercial use requires separate prior written permission. Noncommercial study, research, education, community hosting and modifications are allowed subject to the full terms. There is no duty to publish source. Publishing source or charging nothing does not authorize business use.
 
-| Text | Intended use | Main obligation |
-|---|---|---|
-| [Permissive](licenses/Permissive-1.0.md) | Commercial or private software, tools and documentation | Preserve notices and identify changes. No source publication requirement. |
-| [Network](licenses/Network-1.0.md) | Software whose users should be able to inspect the version they receive or use remotely | Give recipients and users of modified network services access to matching source under the terms specified in the text. |
-| [Education](licenses/Education-1.0.md) | Personal noncommercial projects and institutional teaching or exhibitions | Credit the creators, identify changes and obtain separate permission for commercial uses. |
+Permission must come from the relevant rights holders or their authorized representatives. Identify the project, version, intended user, use, distribution channels, duration and any proposed fees. Silence and a public download are not permission. Anthropic and related parties remain excluded under section 6.
 
-Each text withholds permission for Anthropic’s own use. Independent users may choose their tools subject to the limited processing terms. Public hosting alone does not grant the provider training rights. These are source-available terms with a party exclusion. They do not meet the [Open Source Definition](https://opensource.org/osd).
+## Adoption
 
-The English terms control if adopted. This summary neither licenses other repositories nor changes prior grants. Check the actual scope, third-party notices and applicable law. These drafts have not been independently cleared by legal counsel.
+1. Verify authority over the covered material, including contributions. Existing licenses and independent components retain their terms.
+2. Identify the release, covered paths, exceptions, copyright notices and a permission contact. Include the exact [license file](licenses/NonCommercial-1.0.md), [provenance notice](NOTICE.md) and its accompanying notices. Keep their relative paths intact.
+3. Use `LicenseRef-Serio-NonCommercial-1.0` where custom identifiers are supported. Check distributed archives and service credits. Do not offer a permissive alternative for the same material if permission is meant to be mandatory.
 
-[Text provenance](NOTICE.md) · [Copying the texts](COPYING.md) · [Korean adoption guide](ADOPTION.ko.md) · [Examples in Korean](CASES.ko.md)
+Only NonCommercial 1.0 is finalized here. The [Permissive draft](licenses/Permissive-1.0.md) is unchanged. Projects under MITNC are unaffected. Earlier [Network](licenses/Network-1.0.md) and [Education](licenses/Education-1.0.md) texts remain available as historical proposals. No existing project is automatically relicensed.
 
-[Submit a review comment](https://github.com/Burntgogi/Serio-Public-License/issues/new)
+The English license controls. These terms restrict users and purposes and do not meet the [Open Source Definition](https://opensource.org/osd). They have not been independently reviewed by legal counsel. See [copying terms](COPYING.md).

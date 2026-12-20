@@ -1,4 +1,8 @@
-# 공개 검토 안내
+# 이전 검토안 기록
+
+2026-12-21 · 아래는 초기 검토 질문이다. [NonCommercial 1.0](licenses/NonCommercial-1.0.md)에는 Network의 소스 공개 및 링크 유지 의무가 없다. [Network](licenses/Network-1.0.md)와 [Education](licenses/Education-1.0.md)은 과거 제안으로 보존한다. [Permissive](licenses/Permissive-1.0.md)는 기존 검토안 그대로다.
+
+## 공개 검토 안내
 
 [이슈 작성](https://github.com/Burntgogi/Serio-Public-License/issues/new) · [적용 사례](CASES.ko.md)
 
